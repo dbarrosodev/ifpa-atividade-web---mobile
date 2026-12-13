@@ -1,0 +1,31 @@
+# PDFs dos roteiros
+*.pdf
+
+# Dependencias
+node_modules/
+
+# Expo / React Native
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+.metro-health-check*
+ios/
+android/
+
+# Logs e sistema
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.DS_Store
+Thumbs.db
+*.pem
+.env*.local
+*.tsbuildinfo

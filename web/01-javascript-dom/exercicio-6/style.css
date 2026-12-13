@@ -1,0 +1,16 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  margin-top: 40px;
+}
+
+button {
+  font-size: 20px;
+  padding: 8px 16px;
+  margin: 4px;
+  cursor: pointer;
+}
+
+.negativo {
+  color: red;
+}

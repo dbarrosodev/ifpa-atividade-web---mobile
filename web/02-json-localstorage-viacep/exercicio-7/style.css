@@ -1,0 +1,17 @@
+body {
+  font-family: sans-serif;
+  max-width: 400px;
+  margin: 24px auto;
+}
+
+.carregando {
+  color: gray;
+}
+
+.sucesso {
+  color: green;
+}
+
+.erro {
+  color: crimson;
+}
